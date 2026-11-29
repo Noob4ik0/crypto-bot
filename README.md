@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 54**
+**Posts published: 52**
 
 | Date | Headline |
 |------|----------|
-| 2026-11-28 | Franklin Templeton makes room for HYPE in crypto index ETF… |
-| 2026-11-28 | Fed Governor Waller warns of "zombie chains" as tokenization grows… |
 | 2026-11-28 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
 | 2026-11-28 | CFTC orders Kalshi to pause certain Trump speech contracts… |
 | 2026-11-28 | Binance receives in-principle approval, plans Asia hub in Bhutan… |
+| 2026-11-28 | Binance plans Asia hub in Bhutan, receives preliminary approval… |
+| 2026-11-28 | Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-11-28 13:00 UTC*
+*README auto-updated: 2026-11-29 13:00 UTC*
