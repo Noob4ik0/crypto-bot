@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 52**
+**Posts published: 49**
 
 | Date | Headline |
 |------|----------|
-| 2026-11-28 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
-| 2026-11-28 | CFTC orders Kalshi to pause certain Trump speech contracts… |
-| 2026-11-28 | Binance receives in-principle approval, plans Asia hub in Bhutan… |
-| 2026-11-28 | Binance plans Asia hub in Bhutan, receives preliminary approval… |
-| 2026-11-28 | Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.… |
+| 2026-11-29 | Drift to issue ‘recovery tokens’ in wake of $295m hack… |
+| 2026-11-29 | Strategy shares soar 50% in a month as Bitcoin tops $80,000 ahead of Q1 earnings… |
+| 2026-11-30 | Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FI… |
+| 2026-11-30 | Buda says hacker accessed 190K customers’ data by guessing a password… |
+| 2026-11-30 | Bitcoin ETFs near $6B in outflows before November’s final session… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-11-29 13:00 UTC*
+*README auto-updated: 2026-11-30 13:00 UTC*
