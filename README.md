@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 48**
+**Posts published: 47**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-01 | Mercado Bitcoin restores more trading services after $49M hack… |
-| 2026-12-01 | SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile… |
-| 2026-12-01 | Ukraine’s parliament approves bill to regulate and tax crypto assets… |
-| 2026-12-01 | Trump Media borrows $450M against Bitcoin to repay convertible debt… |
-| 2026-12-01 | Russia blocks crypto purchases by investors from 'unfriendly' countries for six … |
+| 2026-12-01 | French bank’s $133M hack tops November crypto-linked thefts: PeckShield… |
+| 2026-12-02 | Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date… |
+| 2026-12-02 | Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a … |
+| 2026-12-02 | Binance serves North Korean hackers a court order via 23,444 tiny bitcoin paymen… |
+| 2026-12-02 | Bitcoin ETF outflow streak nears record as holders face 25% losses… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-01 13:00 UTC*
+*README auto-updated: 2026-12-02 13:00 UTC*
