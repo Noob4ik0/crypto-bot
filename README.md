@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 47**
+**Posts published: 48**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-01 | French bank’s $133M hack tops November crypto-linked thefts: PeckShield… |
-| 2026-12-02 | Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date… |
-| 2026-12-02 | Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a … |
-| 2026-12-02 | Binance serves North Korean hackers a court order via 23,444 tiny bitcoin paymen… |
-| 2026-12-02 | Bitcoin ETF outflow streak nears record as holders face 25% losses… |
+| 2026-12-03 | ApeCoin drops 18% after exploiter turns 1 APE into $9.9M… |
+| 2026-12-03 | Brazil probes former economy minister over alleged crypto Ponzi scheme: Report… |
+| 2026-12-03 | Trump Media gave its bitcoin lender the right to sell coins backing a $200 milli… |
+| 2026-12-03 | The U.S. just issued an AI security warning that could put bitcoin’s math to the… |
+| 2026-12-03 | Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-02 13:00 UTC*
+*README auto-updated: 2026-12-03 13:00 UTC*
