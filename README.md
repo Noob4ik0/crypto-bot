@@ -17,11 +17,11 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 | Date | Headline |
 |------|----------|
-| 2026-12-03 | ApeCoin drops 18% after exploiter turns 1 APE into $9.9M… |
-| 2026-12-03 | Brazil probes former economy minister over alleged crypto Ponzi scheme: Report… |
-| 2026-12-03 | Trump Media gave its bitcoin lender the right to sell coins backing a $200 milli… |
-| 2026-12-03 | The U.S. just issued an AI security warning that could put bitcoin’s math to the… |
-| 2026-12-03 | Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning… |
+| 2026-12-04 | Anthropic, Google, Microsoft join US push for post-quantum cryptography… |
+| 2026-12-04 | Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics… |
+| 2026-12-04 | Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target… |
+| 2026-12-04 | Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears… |
+| 2026-12-04 | Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-03 13:00 UTC*
+*README auto-updated: 2026-12-04 13:00 UTC*
