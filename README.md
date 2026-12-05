@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 48**
+**Posts published: 44**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-04 | Anthropic, Google, Microsoft join US push for post-quantum cryptography… |
-| 2026-12-04 | Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics… |
-| 2026-12-04 | Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target… |
 | 2026-12-04 | Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears… |
 | 2026-12-04 | Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now… |
+| 2026-12-04 | Token Terminal to acquire Artemis’ crypto data business… |
+| 2026-12-05 | Fed Governor Waller warns of "zombie chains" as tokenization grows… |
+| 2026-12-05 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-04 13:00 UTC*
+*README auto-updated: 2026-12-05 13:00 UTC*
