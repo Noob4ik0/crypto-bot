@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 44**
+**Posts published: 45**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-04 | Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears… |
-| 2026-12-04 | Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now… |
-| 2026-12-04 | Token Terminal to acquire Artemis’ crypto data business… |
 | 2026-12-05 | Fed Governor Waller warns of "zombie chains" as tokenization grows… |
 | 2026-12-05 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
+| 2026-12-05 | Binance obtains $6.5 billion freezing order for stolen crypto… |
+| 2026-12-05 | Binance announces post-quantum upgrade for blockchain security… |
+| 2026-12-05 | CFTC orders Kalshi to pause certain Trump speech contracts… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-05 13:00 UTC*
+*README auto-updated: 2026-12-06 13:00 UTC*
