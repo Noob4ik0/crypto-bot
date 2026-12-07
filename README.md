@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 45**
+**Posts published: 43**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-05 | Fed Governor Waller warns of "zombie chains" as tokenization grows… |
-| 2026-12-05 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
-| 2026-12-05 | Binance obtains $6.5 billion freezing order for stolen crypto… |
-| 2026-12-05 | Binance announces post-quantum upgrade for blockchain security… |
-| 2026-12-05 | CFTC orders Kalshi to pause certain Trump speech contracts… |
+| 2026-12-06 | Bank of Russia clears 17 crypto exchangers as Sberbank and VTB ready retail trad… |
+| 2026-12-06 | Drift to issue ‘recovery tokens’ in wake of $295m hack… |
+| 2026-12-06 | This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—W… |
+| 2026-12-07 | NSA mulls restrictions on AI-powered cryptography research: Reuters… |
+| 2026-12-07 | NSA Weighs Security Clearances for AI Cryptography Research: Report… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-06 13:00 UTC*
+*README auto-updated: 2026-12-07 13:00 UTC*
