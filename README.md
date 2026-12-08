@@ -17,11 +17,11 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 | Date | Headline |
 |------|----------|
-| 2026-12-06 | Bank of Russia clears 17 crypto exchangers as Sberbank and VTB ready retail trad… |
-| 2026-12-06 | Drift to issue ‘recovery tokens’ in wake of $295m hack… |
-| 2026-12-06 | This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—W… |
-| 2026-12-07 | NSA mulls restrictions on AI-powered cryptography research: Reuters… |
-| 2026-12-07 | NSA Weighs Security Clearances for AI Cryptography Research: Report… |
+| 2026-12-08 | Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fe… |
+| 2026-12-08 | Tornado Cash bleeds $44M after Ethereum’s cryptography warning… |
+| 2026-12-08 | BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan… |
+| 2026-12-08 | Ukraine’s parliament approves bill to regulate and tax crypto assets… |
+| 2026-12-08 | Fidelity’s $340M haul drags Bitcoin ETFs out of slump… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-07 13:00 UTC*
+*README auto-updated: 2026-12-08 13:00 UTC*
