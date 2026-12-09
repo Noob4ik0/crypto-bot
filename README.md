@@ -17,11 +17,11 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 | Date | Headline |
 |------|----------|
-| 2026-12-08 | Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fe… |
-| 2026-12-08 | Tornado Cash bleeds $44M after Ethereum’s cryptography warning… |
-| 2026-12-08 | BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan… |
-| 2026-12-08 | Ukraine’s parliament approves bill to regulate and tax crypto assets… |
-| 2026-12-08 | Fidelity’s $340M haul drags Bitcoin ETFs out of slump… |
+| 2026-12-09 | SEC proposes broker-dealer overhaul to bring crypto, securities under one roof… |
+| 2026-12-09 | The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect… |
+| 2026-12-09 | Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History… |
+| 2026-12-09 | Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows… |
+| 2026-12-09 | Ethereum Foundation declares ‘war mode’ to fast-track quantum security… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-08 13:00 UTC*
+*README auto-updated: 2026-12-09 13:00 UTC*
