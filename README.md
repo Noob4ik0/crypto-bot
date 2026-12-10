@@ -17,11 +17,11 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 | Date | Headline |
 |------|----------|
-| 2026-12-09 | SEC proposes broker-dealer overhaul to bring crypto, securities under one roof… |
-| 2026-12-09 | The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect… |
-| 2026-12-09 | Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History… |
-| 2026-12-09 | Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows… |
-| 2026-12-09 | Ethereum Foundation declares ‘war mode’ to fast-track quantum security… |
+| 2026-12-10 | Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Up… |
+| 2026-12-10 | Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense … |
+| 2026-12-10 | Hong Kong passes crypto tax break, courting funds and family offices… |
+| 2026-12-10 | Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K… |
+| 2026-12-10 | Morning Minute: Labor Department Opens the 401(k) Door to Crypto… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-09 13:00 UTC*
+*README auto-updated: 2026-12-10 13:00 UTC*
