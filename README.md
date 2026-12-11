@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 43**
+**Posts published: 46**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-10 | Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Up… |
-| 2026-12-10 | Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense … |
-| 2026-12-10 | Hong Kong passes crypto tax break, courting funds and family offices… |
-| 2026-12-10 | Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K… |
-| 2026-12-10 | Morning Minute: Labor Department Opens the 401(k) Door to Crypto… |
+| 2026-12-10 | Coinbase sets January deadline for Bitcoin quantum security upgrades… |
+| 2026-12-11 | US regulators push ahead with crypto rules before Democrats take control… |
+| 2026-12-11 | Ethereum weighs greater power for large validators to counter quantum threats… |
+| 2026-12-11 | The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat… |
+| 2026-12-11 | Blockchain.com among first crypto exchanges registered by Nigerian SEC… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-10 13:00 UTC*
+*README auto-updated: 2026-12-11 13:00 UTC*
