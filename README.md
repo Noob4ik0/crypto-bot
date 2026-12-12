@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 46**
+**Posts published: 45**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-10 | Coinbase sets January deadline for Bitcoin quantum security upgrades… |
-| 2026-12-11 | US regulators push ahead with crypto rules before Democrats take control… |
-| 2026-12-11 | Ethereum weighs greater power for large validators to counter quantum threats… |
-| 2026-12-11 | The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat… |
 | 2026-12-11 | Blockchain.com among first crypto exchanges registered by Nigerian SEC… |
+| 2026-12-11 | Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears… |
+| 2026-12-11 | Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads… |
+| 2026-12-11 | Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Tod… |
+| 2026-12-12 | Fed Governor Waller warns of "zombie chains" as tokenization grows… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-11 13:00 UTC*
+*README auto-updated: 2026-12-12 13:00 UTC*
