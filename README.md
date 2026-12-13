@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 45**
+**Posts published: 46**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-11 | Blockchain.com among first crypto exchanges registered by Nigerian SEC… |
-| 2026-12-11 | Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears… |
-| 2026-12-11 | Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads… |
-| 2026-12-11 | Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Tod… |
 | 2026-12-12 | Fed Governor Waller warns of "zombie chains" as tokenization grows… |
+| 2026-12-12 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
+| 2026-12-12 | Binance obtains $6.5 billion freezing order for stolen crypto… |
+| 2026-12-13 | Hylo offers 10% bounty to recover funds after $9.86M Solana exploit… |
+| 2026-12-13 | CFTC orders Kalshi to pause certain Trump speech contracts… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-12 13:00 UTC*
+*README auto-updated: 2026-12-13 13:00 UTC*
