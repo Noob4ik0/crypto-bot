@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 46**
+**Posts published: 45**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-12 | Fed Governor Waller warns of "zombie chains" as tokenization grows… |
-| 2026-12-12 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
-| 2026-12-12 | Binance obtains $6.5 billion freezing order for stolen crypto… |
-| 2026-12-13 | Hylo offers 10% bounty to recover funds after $9.86M Solana exploit… |
-| 2026-12-13 | CFTC orders Kalshi to pause certain Trump speech contracts… |
+| 2026-12-13 | Bank of Russia clears 17 crypto exchangers as Sberbank and VTB ready retail trad… |
+| 2026-12-13 | Drift to issue ‘recovery tokens’ in wake of $295m hack… |
+| 2026-12-14 | Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week… |
+| 2026-12-14 | Bitcoin ETFs draw $571M in first weekly inflows in seven weeks… |
+| 2026-12-14 | Bitwise lines up 10 crypto ETPs for Italy’s retail market… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-13 13:00 UTC*
+*README auto-updated: 2026-12-14 13:00 UTC*
