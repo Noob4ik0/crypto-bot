@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 45**
+**Posts published: 41**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-13 | Bank of Russia clears 17 crypto exchangers as Sberbank and VTB ready retail trad… |
-| 2026-12-13 | Drift to issue ‘recovery tokens’ in wake of $295m hack… |
-| 2026-12-14 | Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week… |
-| 2026-12-14 | Bitcoin ETFs draw $571M in first weekly inflows in seven weeks… |
-| 2026-12-14 | Bitwise lines up 10 crypto ETPs for Italy’s retail market… |
+| 2026-12-14 | AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies… |
+| 2026-12-14 | US regulator kicks off stablecoin licensing under new federal rules… |
+| 2026-12-15 | Coalition of 24 US states sue to block CFTC’s new prediction market rule… |
+| 2026-12-15 | US states sue to block CFTC’s new prediction market rule… |
+| 2026-12-15 | Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-14 13:00 UTC*
+*README auto-updated: 2026-12-15 13:00 UTC*
