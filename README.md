@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 41**
+**Posts published: 39**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-14 | AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies… |
-| 2026-12-14 | US regulator kicks off stablecoin licensing under new federal rules… |
-| 2026-12-15 | Coalition of 24 US states sue to block CFTC’s new prediction market rule… |
-| 2026-12-15 | US states sue to block CFTC’s new prediction market rule… |
-| 2026-12-15 | Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK… |
+| 2026-12-15 | Ethereum tests faster staking exits as $2B in ETH awaits withdrawal… |
+| 2026-12-15 | Bitcoin dormant for 15 years moves at record pace: Galaxy… |
+| 2026-12-16 | WisdomTree secures SEC relief for tokenized ETF shares… |
+| 2026-12-16 | The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain… |
+| 2026-12-16 | ZKsync votes to end mandatory tokenholder approval for protocol upgrades… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-15 13:00 UTC*
+*README auto-updated: 2026-12-16 13:00 UTC*
