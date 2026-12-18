@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 36**
+**Posts published: 35**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-16 | Gemini seeks $50M debt raise, flags potential Bitcoin sales… |
-| 2026-12-16 | US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw… |
-| 2026-12-17 | Robinhood joins crypto firms seeking US national bank charters… |
-| 2026-12-17 | SEC staff says certain DeFi lending activities don’t require registration… |
-| 2026-12-17 | EU adopts 22nd Russia sanctions package targeting crypto firms… |
+| 2026-12-17 | Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptogr… |
+| 2026-12-17 | Crypto lobby resets Washington strategy as Democrats take Congress… |
+| 2026-12-17 | North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express… |
+| 2026-12-18 | WisdomTree gets SEC staff no-action letter for tokenized ETF… |
+| 2026-12-18 | Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-17 13:00 UTC*
+*README auto-updated: 2026-12-18 13:00 UTC*
