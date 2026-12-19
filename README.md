@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 35**
+**Posts published: 37**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-17 | Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptogr… |
-| 2026-12-17 | Crypto lobby resets Washington strategy as Democrats take Congress… |
-| 2026-12-17 | North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express… |
-| 2026-12-18 | WisdomTree gets SEC staff no-action letter for tokenized ETF… |
-| 2026-12-18 | Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft… |
+| 2026-12-18 | Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum… |
+| 2026-12-18 | North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI… |
+| 2026-12-18 | Coinbase Drops Identity Verification Provider After Customer Data Breach… |
+| 2026-12-18 | Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’… |
+| 2026-12-19 | Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most o… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-18 13:00 UTC*
+*README auto-updated: 2026-12-19 13:00 UTC*
