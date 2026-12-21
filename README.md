@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 36**
+**Posts published: 34**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-18 | Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’… |
-| 2026-12-19 | Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most o… |
-| 2026-12-19 | Fed Governor Waller warns of "zombie chains" as tokenization grows… |
 | 2026-12-19 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
 | 2026-12-19 | Binance obtains $6.5 billion freezing order for stolen crypto… |
+| 2026-12-20 | North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Mont… |
+| 2026-12-20 | CFTC orders Kalshi to pause certain Trump speech contracts… |
+| 2026-12-21 | US Senate confirms four new SEC, CFTC commissioners… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-20 13:00 UTC*
+*README auto-updated: 2026-12-21 13:00 UTC*
