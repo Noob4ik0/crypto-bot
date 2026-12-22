@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 34**
+**Posts published: 35**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-19 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
-| 2026-12-19 | Binance obtains $6.5 billion freezing order for stolen crypto… |
-| 2026-12-20 | North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Mont… |
-| 2026-12-20 | CFTC orders Kalshi to pause certain Trump speech contracts… |
-| 2026-12-21 | US Senate confirms four new SEC, CFTC commissioners… |
+| 2026-12-21 | Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase… |
+| 2026-12-22 | JPMorgan extends blockchain deposit services to Japanese lenders: Report… |
+| 2026-12-22 | Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote… |
+| 2026-12-22 | BitGo wins $100M ruling against Galaxy Digital over failed merger… |
+| 2026-12-22 | DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-21 13:00 UTC*
+*README auto-updated: 2026-12-22 13:00 UTC*
