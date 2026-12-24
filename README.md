@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 37**
+**Posts published: 32**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-23 | Crypto exchange Paribu halts withdrawals after hot wallet incident… |
-| 2026-12-23 | Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rul… |
 | 2026-12-23 | Ukraine’s parliament approves bill to regulate and tax crypto assets… |
 | 2026-12-23 | Crypto exchange Paribu to cover losses after hot wallet theft… |
 | 2026-12-23 | Nvidia agrees to $290 million settlement in shareholder suit over crypto mining… |
+| 2026-12-23 | Ethereum devs back PQ Orbit for post-quantum consensus upgrade… |
+| 2026-12-23 | Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-23 13:00 UTC*
+*README auto-updated: 2026-12-24 13:00 UTC*
