@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 32**
+**Posts published: 29**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-23 | Ukraine’s parliament approves bill to regulate and tax crypto assets… |
-| 2026-12-23 | Crypto exchange Paribu to cover losses after hot wallet theft… |
-| 2026-12-23 | Nvidia agrees to $290 million settlement in shareholder suit over crypto mining… |
 | 2026-12-23 | Ethereum devs back PQ Orbit for post-quantum consensus upgrade… |
 | 2026-12-23 | Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits… |
+| 2026-12-24 | Russia’s largest bank Sberbank rolls out crypto trading… |
+| 2026-12-25 | WisdomTree gets SEC staff no-action letter for tokenized ETF… |
+| 2026-12-25 | Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-24 13:00 UTC*
+*README auto-updated: 2026-12-25 13:00 UTC*
