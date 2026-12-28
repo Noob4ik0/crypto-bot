@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 25**
+**Posts published: 23**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-24 | Russia’s largest bank Sberbank rolls out crypto trading… |
-| 2026-12-25 | WisdomTree gets SEC staff no-action letter for tokenized ETF… |
-| 2026-12-25 | Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows… |
 | 2026-12-25 | Coinbase confirms exploit on Christmas, says user funds safe… |
 | 2026-12-25 | Lido operator Launchnodes to exit Ethereum validators following security breach… |
+| 2026-12-27 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
+| 2026-12-27 | Binance obtains $6.5 billion freezing order for stolen crypto… |
+| 2026-12-27 | CFTC orders Kalshi to pause certain Trump speech contracts… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-27 13:00 UTC*
+*README auto-updated: 2026-12-28 13:00 UTC*
