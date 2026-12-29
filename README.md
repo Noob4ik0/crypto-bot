@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 23**
+**Posts published: 22**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-25 | Coinbase confirms exploit on Christmas, says user funds safe… |
-| 2026-12-25 | Lido operator Launchnodes to exit Ethereum validators following security breach… |
-| 2026-12-27 | CFTC approves Backpack to run derivatives exchange and clearinghouse… |
-| 2026-12-27 | Binance obtains $6.5 billion freezing order for stolen crypto… |
-| 2026-12-27 | CFTC orders Kalshi to pause certain Trump speech contracts… |
+| 2026-12-28 | Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Excha… |
+| 2026-12-28 | Aave approves up to $63M to settle Kelp exploit debt on Ethereum… |
+| 2026-12-29 | Aave proposal seeks to accelerate $477M leveraged ETH unwind… |
+| 2026-12-29 | Coinbase hacker began prepping 19 months before attack: BitOK… |
+| 2026-12-29 | Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-28 13:00 UTC*
+*README auto-updated: 2026-12-29 13:00 UTC*
