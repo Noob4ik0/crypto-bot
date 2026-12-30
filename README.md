@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 22**
+**Posts published: 25**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-28 | Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Excha… |
-| 2026-12-28 | Aave approves up to $63M to settle Kelp exploit debt on Ethereum… |
-| 2026-12-29 | Aave proposal seeks to accelerate $477M leveraged ETH unwind… |
-| 2026-12-29 | Coinbase hacker began prepping 19 months before attack: BitOK… |
-| 2026-12-29 | Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows… |
+| 2026-12-30 | Polygon’s $1T stablecoin year follows shift toward payments… |
+| 2026-12-30 | Solana lender Save to shut down after exploit, citing AI security risks… |
+| 2026-12-30 | Coinbase confirms $87.5M loss from Christmas Day exploit… |
+| 2026-12-30 | FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model… |
+| 2026-12-30 | Bittensor stops producing blocks amid suspected crypto exploit… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-29 13:00 UTC*
+*README auto-updated: 2026-12-30 13:00 UTC*
