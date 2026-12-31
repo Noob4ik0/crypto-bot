@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 25**
+**Posts published: 31**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-30 | Polygon’s $1T stablecoin year follows shift toward payments… |
-| 2026-12-30 | Solana lender Save to shut down after exploit, citing AI security risks… |
-| 2026-12-30 | Coinbase confirms $87.5M loss from Christmas Day exploit… |
-| 2026-12-30 | FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model… |
-| 2026-12-30 | Bittensor stops producing blocks amid suspected crypto exploit… |
+| 2026-12-30 | Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana … |
+| 2026-12-30 | Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana … |
+| 2026-12-31 | Fed officials float larger rate hikes as inflation progress stalls… |
+| 2026-12-31 | Ukraine’s parliament approves bill to regulate and tax crypto assets… |
+| 2026-12-31 | NSA names cryptographic algorithms at risk from AI advances… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2026-12-30 13:00 UTC*
+*README auto-updated: 2026-12-31 13:00 UTC*
