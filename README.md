@@ -13,15 +13,15 @@ AI scores each headline 1–10. Only scores ≥ 7 get published.
 
 ## 📊 Activity (last 7 days)
 
-**Posts published: 29**
+**Posts published: 32**
 
 | Date | Headline |
 |------|----------|
-| 2026-12-31 | Fed officials float larger rate hikes as inflation progress stalls… |
-| 2026-12-31 | Ukraine’s parliament approves bill to regulate and tax crypto assets… |
-| 2026-12-31 | NSA names cryptographic algorithms at risk from AI advances… |
 | 2026-12-31 | A serial hacker? Bittensor attacker’s wallets linked to 19 incidents… |
 | 2026-12-31 | Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk… |
+| 2027-01-01 | Relay halts services as 2027 kicks off with suspected $11M exploit… |
+| 2027-01-01 | US Bitcoin ETFs post first annual net outflows as investors pull $7.3B… |
+| 2027-01-01 | WisdomTree gets SEC staff no-action letter for tokenized ETF… |
 
 ## Setup
 
@@ -39,4 +39,4 @@ See `.env.example` for required keys:
 - `OPENROUTER_API_KEY` — OpenRouter API key (free tier works)
 
 ---
-*README auto-updated: 2027-01-01 13:00 UTC*
+*README auto-updated: 2027-01-02 13:00 UTC*
